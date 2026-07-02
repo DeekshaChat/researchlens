@@ -1,0 +1,11 @@
+streamlit
+torch
+torchvision
+transformers
+sentence-transformers
+numpy
+pandas
+scikit-learn
+pypdf
+pymupdf
+tqdm
